@@ -5,6 +5,7 @@ To run this script:
 4. Select photo using the "Photo" button (any photo that can be opened in Photoshop) and click "Render".
 
 1. uhiuhiuhui
+2. 8werfw9e8yfh
 hiuhiuh
 The effect should get created and the result should be as follows:
 
