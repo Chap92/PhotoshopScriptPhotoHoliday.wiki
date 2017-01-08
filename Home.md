@@ -4,7 +4,7 @@ To run this script:
 3. Select the script in resulting dialog-box. This will open the GUI.
 4. Select photo using the "Photo" button (any photo that can be opened in Photoshop) and click "Render".
 
-1. uhiuhiuhui
+1. Simply paste the script in any folder on your system.
 2. 8werfw9e8yfh
 3. sdfioshdfosdihfiof
 4. sdfiosdfosdi
