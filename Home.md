@@ -6,6 +6,9 @@ To run this script:
 
 1. uhiuhiuhui
 2. 8werfw9e8yfh
+3. sdfioshdfosdihfiof
+4. sdfiosdfosdi
+
 hiuhiuh
 The effect should get created and the result should be as follows:
 
