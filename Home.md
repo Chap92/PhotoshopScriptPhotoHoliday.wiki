@@ -7,5 +7,6 @@ To run this script:
 
 
 The effect should get created and the resulting photo will look like this:
+
 ![Photo-Holiday-Effect](https://picotry.com/wp-content/uploads/2017/01/Photo-Holiday.jpg)
 
